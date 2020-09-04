@@ -14,24 +14,24 @@ npm install truffle-flattener -g
 
 ```
 cd protocol
-truffle-flattener contracts/src/allocator/Allocator.sol > flattened/allocator/Allocator.flattened.sol
-truffle-flattener contracts/src/common/config/AddressConfig.sol > flattened/common/config/AddressConfig.flattened.sol
-truffle-flattener contracts/src/dev/Dev.sol > flattened/dev/Dev.flattened.sol
-truffle-flattener contracts/src/dev/DevMigration.sol > flattened/dev/DevMigration.flattened.sol
-truffle-flattener contracts/src/lockup/Lockup.sol > flattened/lockup/Lockup.flattened.sol
-truffle-flattener contracts/src/market/Market.sol > flattened/market/Market.flattened.sol
-truffle-flattener contracts/src/market/MarketFactory.sol > flattened/market/MarketFactory.flattened.sol
-truffle-flattener contracts/src/market/MarketGroup.sol > flattened/market/MarketGroup.flattened.sol
-truffle-flattener contracts/src/metrics/MetricsFactory.sol > flattened/metrics/MetricsFactory.flattened.sol
-truffle-flattener contracts/src/metrics/MetricsGroup.sol > flattened/metrics/MetricsGroup.flattened.sol
-truffle-flattener contracts/src/policy/PolicyFactory.sol > flattened/policy/PolicyFactory.flattened.sol
-truffle-flattener contracts/src/policy/PolicyGroup.sol > flattened/policy/PolicyGroup.flattened.sol
-truffle-flattener contracts/src/policy/PolicySet.sol > flattened/policy/PolicySet.flattened.sol
-truffle-flattener contracts/src/property/PropertyFactory.sol > flattened/property/PropertyFactory.flattened.sol
-truffle-flattener contracts/src/property/PropertyGroup.sol > flattened/property/PropertyGroup.flattened.sol
-truffle-flattener contracts/src/vote/VoteCounter.sol > flattened/vote/VoteCounter.flattened.sol
-truffle-flattener contracts/src/withdraw/Withdraw.sol > flattened/withdraw/Withdraw.flattened.sol
-truffle-flattener contracts/src/withdraw/WithdrawStorage.sol > flattened/withdraw/WithdrawStorage.flattened.sol
+truffle-flattener contracts/src/allocator/Allocator.sol > build/Allocator.flattened.sol
+truffle-flattener contracts/src/common/config/AddressConfig.sol > build/AddressConfig.flattened.sol
+truffle-flattener contracts/src/dev/Dev.sol > build/Dev.flattened.sol
+truffle-flattener contracts/src/dev/DevMigration.sol > build/DevMigration.flattened.sol
+truffle-flattener contracts/src/lockup/Lockup.sol > build/Lockup.flattened.sol
+truffle-flattener contracts/src/market/Market.sol > build/Market.flattened.sol
+truffle-flattener contracts/src/market/MarketFactory.sol > build/MarketFactory.flattened.sol
+truffle-flattener contracts/src/market/MarketGroup.sol > build/MarketGroup.flattened.sol
+truffle-flattener contracts/src/metrics/MetricsFactory.sol > build/MetricsFactory.flattened.sol
+truffle-flattener contracts/src/metrics/MetricsGroup.sol > build/MetricsGroup.flattened.sol
+truffle-flattener contracts/src/policy/PolicyFactory.sol > build/PolicyFactory.flattened.sol
+truffle-flattener contracts/src/policy/PolicyGroup.sol > build/PolicyGroup.flattened.sol
+truffle-flattener contracts/src/policy/PolicySet.sol > build/PolicySet.flattened.sol
+truffle-flattener contracts/src/property/PropertyFactory.sol > build/PropertyFactory.flattened.sol
+truffle-flattener contracts/src/property/PropertyGroup.sol > build/PropertyGroup.flattened.sol
+truffle-flattener contracts/src/vote/VoteCounter.sol > build/VoteCounter.flattened.sol
+truffle-flattener contracts/src/withdraw/Withdraw.sol > build/Withdraw.flattened.sol
+truffle-flattener contracts/src/withdraw/WithdrawStorage.sol > build/WithdrawStorage.flattened.sol
 ```
 
 # Etherscan 登録
