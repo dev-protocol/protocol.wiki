@@ -33,3 +33,25 @@ truffle-flattener contracts/src/vote/VoteCounter.sol > flattened/vote/VoteCounte
 truffle-flattener contracts/src/withdraw/Withdraw.sol > flattened/withdraw/Withdraw.flattened.sol
 truffle-flattener contracts/src/withdraw/WithdrawStorage.sol > flattened/withdraw/WithdrawStorage.flattened.sol
 ```
+
+# Etherscan 登録
+
+(注：画面 UI、Version 番号、アドレス等は予告なく変更される場合があります)
+
+コントラクトアドレスの設定画面で、
+
+```
+Compiler Type->Solidity(Single File)
+Compiler Version->0.5.17
+License Type->MPL-2.0
+```
+
+を選択する。
+
+登録画面で、
+
+```
+Optimization->yes
+Enter the Solidity Contract Code below->作成した結合ファイルの中身を貼り付け
+Constructor Arguments-> コンストラクタ引数作成サイト(https://abi.hashex.org/#)等を利用して作成、貼り付け
+```
