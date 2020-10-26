@@ -54,4 +54,5 @@ License Type->MPL-2.0
 Optimization->yes
 Enter the Solidity Contract Code below->作成した結合ファイルの中身を貼り付け
 Constructor Arguments-> コンストラクタ引数作成サイト(https://abi.hashex.org/#)等を利用して作成、貼り付け
+0000000000000000000000001d415aa39d647834786eb9b5a333a50e9935b796　みたいに
 ```
