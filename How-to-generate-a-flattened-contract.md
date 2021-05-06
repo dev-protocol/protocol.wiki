@@ -17,6 +17,7 @@ cd protocol
 truffle-flattener contracts/src/allocator/Allocator.sol > build/Allocator.flattened.sol
 truffle-flattener contracts/src/common/config/AddressConfig.sol > build/AddressConfig.flattened.sol
 truffle-flattener contracts/src/dev/Dev.sol > build/Dev.flattened.sol
+truffle-flattener contracts/src/dev/DevMinter.sol > build/DevMinter.flattened.sol
 truffle-flattener contracts/src/dev/DevMigration.sol > build/DevMigration.flattened.sol
 truffle-flattener contracts/src/lockup/Lockup.sol > build/Lockup.flattened.sol
 truffle-flattener contracts/src/market/Market.sol > build/Market.flattened.sol
