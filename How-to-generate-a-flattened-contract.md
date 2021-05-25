@@ -55,6 +55,7 @@ Optimization->yes
 Enter the Solidity Contract Code below->作成した結合ファイルの中身を貼り付け
 Constructor Arguments-> コンストラクタ引数作成サイト(https://abi.hashex.org/#)等を利用して作成、貼り付け
 0000000000000000000000001d415aa39d647834786eb9b5a333a50e9935b796　とか
+0000000000000000000000001d415aa39d647834786eb9b5a333a50e9935b7960000000000000000000000004596dae6955693c50522f1b06bdbf7b93ceb5479 とか
 000000000000000000000000d6d07f1c048bdf2b3d5d9b6c25ed1fc5348d0a70　みたいに
 上は本番環境、下はropsten
 ```
