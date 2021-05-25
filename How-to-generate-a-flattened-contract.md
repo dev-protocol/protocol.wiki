@@ -32,7 +32,6 @@ truffle-flattener contracts/src/property/PropertyFactory.sol > build/PropertyFac
 truffle-flattener contracts/src/property/PropertyGroup.sol > build/PropertyGroup.flattened.sol
 truffle-flattener contracts/src/vote/VoteCounter.sol > build/VoteCounter.flattened.sol
 truffle-flattener contracts/src/withdraw/Withdraw.sol > build/Withdraw.flattened.sol
-truffle-flattener contracts/src/withdraw/WithdrawStorage.sol > build/WithdrawStorage.flattened.sol
 ```
 
 # Etherscan 登録
